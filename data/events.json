@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T05:09:30.670Z",
+  "generated": "2026-12-08T16:52:19.369Z",
   "region": "na",
   "events": [
     {
@@ -19,7 +19,7 @@
         }
       ],
       "firstSeen": "2026-11-23T18:06:38.518Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     },
     {
       "id": "976d4159821fbe701edc301482bd15c1e46ed49c",
@@ -462,7 +462,7 @@
         }
       ],
       "firstSeen": "2026-11-23T18:06:38.518Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     },
     {
       "id": "a1e7b4b48e2d3e6e107323290d79911821b3398a",
@@ -500,7 +500,7 @@
         }
       ],
       "firstSeen": "2026-11-23T18:06:38.518Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     },
     {
       "id": "bb6d58b22f82ab0d4df42702f89a15910c625acf",
@@ -519,7 +519,7 @@
         }
       ],
       "firstSeen": "2026-11-23T18:06:38.518Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     },
     {
       "id": "06070c9dcaff42462adfa7422f22d5aa3bfbad56",
@@ -571,7 +571,7 @@
         }
       ],
       "firstSeen": "2026-11-26T12:50:33.157Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     },
     {
       "id": "771b41f4e4657dc831efb9885a83143a83736ec3",
@@ -628,7 +628,7 @@
         }
       ],
       "firstSeen": "2026-12-04T06:06:01.652Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     },
     {
       "id": "0db56e0630897e1437974c973172544dc0e33c33",
@@ -654,7 +654,7 @@
         }
       ],
       "firstSeen": "2026-11-23T18:06:38.518Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     },
     {
       "id": "c10fb67533654a9a47542ed176cb5a7293a87b5e",
@@ -673,7 +673,7 @@
         }
       ],
       "firstSeen": "2026-11-26T12:50:33.157Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     },
     {
       "id": "37232703311af5890f1101cf4f7e83637681d211",
@@ -699,7 +699,7 @@
         }
       ],
       "firstSeen": "2026-12-02T04:39:55.995Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     },
     {
       "id": "3e0f3cebb70090699b4e20503d5494d8e33e7df5",
@@ -718,7 +718,7 @@
         }
       ],
       "firstSeen": "2026-11-24T14:58:13.222Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     },
     {
       "id": "ff9a765a27236b66f516cac46a8eb33fab7930a3",
@@ -737,7 +737,7 @@
         }
       ],
       "firstSeen": "2026-11-24T14:58:13.222Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     },
     {
       "id": "d58ccc2cb1eca9232ea4e06b48e080254b4cb868",
@@ -763,7 +763,7 @@
         }
       ],
       "firstSeen": "2026-12-02T04:39:55.995Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     },
     {
       "id": "6ae5c5c6c81fe89a5df9cbb37fe3db141da4e1d6",
@@ -782,7 +782,7 @@
         }
       ],
       "firstSeen": "2026-12-04T06:06:01.652Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     },
     {
       "id": "6b2b9e6e614b2c4d77f23bdfdab74974955204ef",
@@ -805,10 +805,17 @@
           "allDay": true,
           "approx": false,
           "text": "Sunday, April 4, 2027 (PDT)"
+        },
+        {
+          "start": "2026-12-08T08:00:00.000Z",
+          "end": null,
+          "allDay": true,
+          "approx": false,
+          "text": "Tuesday, December 8, 2026 (PST)"
         }
       ],
       "firstSeen": "2026-12-04T15:01:41.444Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     },
     {
       "id": "6acc4251a108e59ba1aecf28ac418632fadc0ac5",
@@ -834,7 +841,7 @@
         }
       ],
       "firstSeen": "2026-11-23T18:06:38.518Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     },
     {
       "id": "99cb1c2eb3933a9d8395aa9bc36d610efcbd33f6",
@@ -853,7 +860,7 @@
         }
       ],
       "firstSeen": "2026-12-03T05:13:40.396Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     },
     {
       "id": "c14dd586301fe2f7fa0a5ff963f4fb7b5e4d0705",
@@ -879,7 +886,7 @@
         }
       ],
       "firstSeen": "2026-12-04T15:01:41.444Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     },
     {
       "id": "177add441973f410a7af20848bf852445e2a7f6f",
@@ -905,7 +912,7 @@
         }
       ],
       "firstSeen": "2026-12-04T15:01:41.444Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     },
     {
       "id": "dfb0d9225e6fd32e73831da38f861e962e9ad0e4",
@@ -924,7 +931,7 @@
         }
       ],
       "firstSeen": "2026-12-04T15:01:41.444Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     },
     {
       "id": "fbc88a6a82ea4e8bf53d7e18e2fce927e8fd07e8",
@@ -943,7 +950,45 @@
         }
       ],
       "firstSeen": "2026-12-08T05:09:30.670Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
+    },
+    {
+      "id": "7e9a51f4311b5db923c2755d9a145e4bbc369b50",
+      "title": "Online Store Technical Difficulties (Dec. 7): Follow-up",
+      "url": "https://na.finalfantasyxiv.com/lodestone/news/detail/7e9a51f4311b5db923c2755d9a145e4bbc369b50",
+      "feed": "news",
+      "category": "Status",
+      "published": "2026-12-08T09:05:00Z",
+      "windows": [
+        {
+          "start": "2026-12-07T11:00:00.000Z",
+          "end": "2026-12-08T08:40:00.000Z",
+          "allDay": false,
+          "approx": false,
+          "text": "Dec. 7, 2026 3:00 a.m. (PST) to Dec. 8, 2026 12:40 a.m. (PST)"
+        }
+      ],
+      "firstSeen": "2026-12-08T16:52:19.369Z",
+      "lastSeen": "2026-12-08T16:52:19.369Z"
+    },
+    {
+      "id": "dd8c17f081f23b26472396b7628161a936ba9447",
+      "title": "The Lodestone Maintenance (Dec. 7): Follow-up",
+      "url": "https://na.finalfantasyxiv.com/lodestone/news/detail/dd8c17f081f23b26472396b7628161a936ba9447",
+      "feed": "news",
+      "category": "Maintenance",
+      "published": "2026-12-08T06:30:00Z",
+      "windows": [
+        {
+          "start": "2026-12-07T11:00:00.000Z",
+          "end": "2026-12-08T06:30:00.000Z",
+          "allDay": false,
+          "approx": false,
+          "text": "Dec. 7, 2026 3:00 a.m. to 10:30 p.m. (PST)"
+        }
+      ],
+      "firstSeen": "2026-12-08T16:52:19.369Z",
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     },
     {
       "id": "29fe4dd28b1cc253c6993952f6a4611a400ab0f9",
@@ -969,7 +1014,73 @@
         }
       ],
       "firstSeen": "2026-12-08T05:09:30.670Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
+    },
+    {
+      "id": "168aac285753bd371ac56d7605649b5db20391a9",
+      "title": "All Worlds Maintenance for the Oceanian Data Center Relocation (Dec. 7-8): Follow-up",
+      "url": "https://na.finalfantasyxiv.com/lodestone/news/detail/168aac285753bd371ac56d7605649b5db20391a9",
+      "feed": "news",
+      "category": "Maintenance",
+      "published": "2026-12-08T08:25:00Z",
+      "windows": [
+        {
+          "start": "2026-12-08T08:00:00.000Z",
+          "end": null,
+          "allDay": true,
+          "approx": false,
+          "text": "Dec. 8, 2026 (PST)"
+        },
+        {
+          "start": "2026-12-07T10:00:00.000Z",
+          "end": "2026-12-08T08:40:00.000Z",
+          "allDay": false,
+          "approx": false,
+          "text": "Dec. 7, 2026 2:00 a.m. to Dec. 8, 2026 12:40 a.m. (PST)"
+        },
+        {
+          "start": "2026-12-08T04:00:00.000Z",
+          "end": "2026-12-08T08:40:00.000Z",
+          "allDay": false,
+          "approx": false,
+          "text": "Dec. 7, 2026 8:00 p.m. to Dec. 8, 2026 12:40 a.m. (PST)"
+        }
+      ],
+      "firstSeen": "2026-12-08T16:52:19.369Z",
+      "lastSeen": "2026-12-08T16:52:19.369Z"
+    },
+    {
+      "id": "b883eb06be80ed1fec998a633b1aa0d9db4f0af2",
+      "title": "COMPANION App Maintenance (Dec. 7-8): Follow-up",
+      "url": "https://na.finalfantasyxiv.com/lodestone/news/detail/b883eb06be80ed1fec998a633b1aa0d9db4f0af2",
+      "feed": "news",
+      "category": "Maintenance",
+      "published": "2026-12-08T08:40:00Z",
+      "windows": [
+        {
+          "start": "2026-12-08T08:40:00.000Z",
+          "end": null,
+          "allDay": false,
+          "approx": false,
+          "text": "Dec. 8, 2026 12:40 a.m. (PST)"
+        },
+        {
+          "start": "2026-12-07T10:00:00.000Z",
+          "end": "2026-12-08T08:40:00.000Z",
+          "allDay": false,
+          "approx": false,
+          "text": "Dec. 7, 2026 2:00 a.m. to Dec. 8, 2026 12:40 a.m. (PST)"
+        },
+        {
+          "start": "2026-12-08T04:00:00.000Z",
+          "end": "2026-12-08T08:40:00.000Z",
+          "allDay": false,
+          "approx": false,
+          "text": "Dec. 7, 2026 8:00 p.m. to Dec. 8, 2026 12:40 a.m. (PST)"
+        }
+      ],
+      "firstSeen": "2026-12-08T16:52:19.369Z",
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     },
     {
       "id": "d969ac04b0e575d8099775da448c8d4b1d07e380",
@@ -977,7 +1088,7 @@
       "url": "https://na.finalfantasyxiv.com/lodestone/news/detail/d969ac04b0e575d8099775da448c8d4b1d07e380",
       "feed": "news",
       "category": "Notices",
-      "published": "2026-12-08T04:00:00Z",
+      "published": "2026-12-08T09:05:00Z",
       "windows": [
         {
           "start": "2026-12-09T04:00:00.000Z",
@@ -1034,17 +1145,10 @@
           "allDay": false,
           "approx": false,
           "text": "Dec. 23, 2026 8:00 p.m. and Dec. 24, 2026 3:00 a.m. (PST)"
-        },
-        {
-          "start": "2026-12-07T10:00:00.000Z",
-          "end": "2026-12-08T10:00:00.000Z",
-          "allDay": false,
-          "approx": false,
-          "text": "Dec. 7, 2026 2:00 a.m. to Dec. 8, 2026 2:00 a.m. (PST)"
         }
       ],
       "firstSeen": "2026-11-23T18:06:38.518Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     },
     {
       "id": "6c84b72969f249caf2031aa48c9be07f854da126",
@@ -1063,7 +1167,7 @@
         }
       ],
       "firstSeen": "2026-11-23T18:06:38.518Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     },
     {
       "id": "5ec35217dc1fdfea4e4c12df1fa6d7a27de9691f",
@@ -1082,7 +1186,7 @@
         }
       ],
       "firstSeen": "2026-12-07T15:40:28.030Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     },
     {
       "id": "24aa10218c9195b0cf93bf1d41413dc25084a7ed",
@@ -1160,7 +1264,7 @@
         }
       ],
       "firstSeen": "2026-12-04T06:06:01.652Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     },
     {
       "id": "6980c068417272551bdafc3f215858b2bb08a3a8",
@@ -1242,7 +1346,7 @@
         }
       ],
       "firstSeen": "2026-11-24T23:57:23.455Z",
-      "lastSeen": "2026-12-08T05:09:30.670Z"
+      "lastSeen": "2026-12-08T16:52:19.369Z"
     }
   ]
 }
