@@ -11,8 +11,8 @@
   "freeCompany": "Crystal Veil",
   "activeJob": "Black Mage",
   "activeLevel": 100,
-  "portrait": "https://img2.finalfantasyxiv.com/f/91cf6a74c68684c9cbbebdba9e99c811_2e97c13fdd593d15d543093f8a37b6f0fl0.jpg?1797703485",
-  "face": "https://img2.finalfantasyxiv.com/f/91cf6a74c68684c9cbbebdba9e99c811_2e97c13fdd593d15d543093f8a37b6f0fc0.jpg?1797703485",
+  "portrait": "https://img2.finalfantasyxiv.com/f/91cf6a74c68684c9cbbebdba9e99c811_2e97c13fdd593d15d543093f8a37b6f0fl0.jpg?1797717885",
+  "face": "https://img2.finalfantasyxiv.com/f/91cf6a74c68684c9cbbebdba9e99c811_2e97c13fdd593d15d543093f8a37b6f0fc0.jpg?1797717885",
   "levels": [
     {
       "job": "Paladin",
@@ -151,7 +151,7 @@
       "level": 100
     }
   ],
-  "fetched": "2026-12-19T18:33:28.484Z",
+  "fetched": "2026-12-19T22:17:31.552Z",
   "gear": [
     {
       "name": "Runaway Rod",
@@ -259,5 +259,5 @@
     }
   ],
   "gcRank": "Storm Captain",
-  "parseMs": 5.4
+  "parseMs": 4.8
 }
