@@ -9,10 +9,10 @@
   "cityState": "Gridania",
   "grandCompany": "Maelstrom / Storm Captain",
   "freeCompany": "Crystal Veil",
-  "activeJob": "Black Mage",
-  "activeLevel": 100,
-  "portrait": "https://img2.finalfantasyxiv.com/f/91cf6a74c68684c9cbbebdba9e99c811_2e97c13fdd593d15d543093f8a37b6f0fl0.jpg?1798621485",
-  "face": "https://img2.finalfantasyxiv.com/f/91cf6a74c68684c9cbbebdba9e99c811_2e97c13fdd593d15d543093f8a37b6f0fc0.jpg?1798621485",
+  "activeJob": "Gunbreaker",
+  "activeLevel": 88,
+  "portrait": "https://img2.finalfantasyxiv.com/f/91cf6a74c68684c9cbbebdba9e99c811_2e97c13fdd593d15d543093f8a37b6f0fl0.jpg?1798649972",
+  "face": "https://img2.finalfantasyxiv.com/f/91cf6a74c68684c9cbbebdba9e99c811_2e97c13fdd593d15d543093f8a37b6f0fc0.jpg?1798649972",
   "levels": [
     {
       "job": "Paladin",
@@ -28,7 +28,7 @@
     },
     {
       "job": "Gunbreaker",
-      "level": 87
+      "level": 88
     },
     {
       "job": "Conjurer",
@@ -151,95 +151,95 @@
       "level": 100
     }
   ],
-  "fetched": "2026-12-30T09:31:32.782Z",
+  "fetched": "2026-12-30T17:45:33.678Z",
   "gear": [
     {
-      "name": "Runaway Rod",
-      "category": "Two-handed Thaumaturge's Arm",
-      "itemLevel": 775
+      "name": "Augmented Cryptlurker's Manatrigger",
+      "category": "Gunbreaker's Arm",
+      "itemLevel": 530
     },
     {
-      "name": "Bygone Brass Calot of Casting",
+      "name": "Augmented Cryptlurker's Elmo of Fending",
       "category": "Head",
-      "itemLevel": 780
+      "itemLevel": 530
     },
     {
-      "name": "Heavyweight Coat of Casting",
+      "name": "Augmented Cryptlurker's Cuirass of Fending",
       "category": "Body",
-      "itemLevel": 770
+      "itemLevel": 530
     },
     {
-      "name": "Vana'dielian Gloves of Casting",
+      "name": "Palaka Vambraces of Fending",
       "category": "Hands",
-      "itemLevel": 780
+      "itemLevel": 536
     },
     {
-      "name": "Augmented Bygone Brass Halfslops of Casting",
+      "name": "Augmented Cryptlurker's Hose of Fending",
       "category": "Legs",
-      "itemLevel": 790
+      "itemLevel": 530
     },
     {
-      "name": "Heavyweight Sabatons of Casting",
+      "name": "Augmented Cryptlurker's Sollerets of Fending",
       "category": "Feet",
-      "itemLevel": 770
+      "itemLevel": 530
     },
     {
-      "name": "Heavyweight Ear Cuff of Casting",
+      "name": "Azeyma's Earrings",
       "category": "Earrings",
-      "itemLevel": 770
+      "itemLevel": 560
     },
     {
-      "name": "Heavyweight Neckband of Casting",
+      "name": "Palaka Choker of Fending",
       "category": "Necklace",
-      "itemLevel": 770
+      "itemLevel": 536
     },
     {
-      "name": "Heavyweight Bracelets of Casting",
+      "name": "Augmented Cryptlurker's Bracelet of Fending",
       "category": "Bracelets",
-      "itemLevel": 770
+      "itemLevel": 530
     },
     {
-      "name": "Heavyweight Ring of Casting",
+      "name": "Augmented Cryptlurker's Ring of Fending",
       "category": "Ring",
-      "itemLevel": 770
+      "itemLevel": 530
     },
     {
-      "name": "Bygone Brass Ring of Casting",
+      "name": "Augmented Cryptlurker's Ring of Fending",
       "category": "Ring",
-      "itemLevel": 780
+      "itemLevel": 530
     },
     {
-      "name": "Soul of the Black Mage",
+      "name": "Soul of the Gunbreaker",
       "category": "Soul Crystal",
       "itemLevel": 30
     }
   ],
-  "itemLevel": 775,
+  "itemLevel": 533,
   "attributes": {
-    "Strength": 201,
-    "Dexterity": 440,
-    "Vitality": 6002,
-    "Intelligence": 6084,
-    "Mind": 328,
-    "Critical Hit Rate": 2150,
-    "Determination": 1606,
-    "Direct Hit Rate": 2097,
-    "Defense": 2898,
-    "Magic Defense": 5069,
-    "Attack Power": 201,
-    "Skill Speed": 420,
-    "Attack Magic Potency": 6084,
-    "Healing Magic Potency": 328,
-    "Spell Speed": 1816,
-    "Tenacity": 420,
-    "HP": 171616,
+    "Strength": 1902,
+    "Dexterity": 361,
+    "Vitality": 2015,
+    "Intelligence": 228,
+    "Mind": 378,
+    "Critical Hit Rate": 949,
+    "Determination": 987,
+    "Direct Hit Rate": 396,
+    "Defense": 3488,
+    "Magic Defense": 3488,
+    "Attack Power": 1902,
+    "Skill Speed": 951,
+    "Attack Magic Potency": 228,
+    "Healing Magic Potency": 378,
+    "Spell Speed": 396,
+    "Tenacity": 1241,
+    "HP": 57875,
     "MP": 10000
   },
   "mounts": 71,
-  "minions": 177,
+  "minions": 178,
   "achievements": {
-    "points": 10610,
-    "count": 1271
+    "points": 10615,
+    "count": 1272
   },
   "special": [
     {
@@ -259,5 +259,5 @@
     }
   ],
   "gcRank": "Storm Captain",
-  "parseMs": 5.9
+  "parseMs": 4.9
 }
