@@ -11,8 +11,8 @@
   "freeCompany": "Crystal Veil",
   "activeJob": "Gunbreaker",
   "activeLevel": 88,
-  "portrait": "https://img2.finalfantasyxiv.com/f/91cf6a74c68684c9cbbebdba9e99c811_2e97c13fdd593d15d543093f8a37b6f0fl0.jpg?1798649972",
-  "face": "https://img2.finalfantasyxiv.com/f/91cf6a74c68684c9cbbebdba9e99c811_2e97c13fdd593d15d543093f8a37b6f0fc0.jpg?1798649972",
+  "portrait": "https://img2.finalfantasyxiv.com/f/91cf6a74c68684c9cbbebdba9e99c811_2e97c13fdd593d15d543093f8a37b6f0fl0.jpg?1798671188",
+  "face": "https://img2.finalfantasyxiv.com/f/91cf6a74c68684c9cbbebdba9e99c811_2e97c13fdd593d15d543093f8a37b6f0fc0.jpg?1798671188",
   "levels": [
     {
       "job": "Paladin",
@@ -151,7 +151,7 @@
       "level": 100
     }
   ],
-  "fetched": "2026-12-30T17:45:33.678Z",
+  "fetched": "2026-12-30T23:45:28.974Z",
   "gear": [
     {
       "name": "Augmented Cryptlurker's Manatrigger",
@@ -259,5 +259,5 @@
     }
   ],
   "gcRank": "Storm Captain",
-  "parseMs": 4.9
+  "parseMs": 4.6
 }
