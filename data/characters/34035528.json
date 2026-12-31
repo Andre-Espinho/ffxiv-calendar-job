@@ -11,8 +11,8 @@
   "freeCompany": "Crystal Veil",
   "activeJob": "Gunbreaker",
   "activeLevel": 88,
-  "portrait": "https://img2.finalfantasyxiv.com/f/91cf6a74c68684c9cbbebdba9e99c811_2e97c13fdd593d15d543093f8a37b6f0fl0.jpg?1798728788",
-  "face": "https://img2.finalfantasyxiv.com/f/91cf6a74c68684c9cbbebdba9e99c811_2e97c13fdd593d15d543093f8a37b6f0fc0.jpg?1798728788",
+  "portrait": "https://img2.finalfantasyxiv.com/f/91cf6a74c68684c9cbbebdba9e99c811_2e97c13fdd593d15d543093f8a37b6f0fl0.jpg?1798753988",
+  "face": "https://img2.finalfantasyxiv.com/f/91cf6a74c68684c9cbbebdba9e99c811_2e97c13fdd593d15d543093f8a37b6f0fc0.jpg?1798753988",
   "levels": [
     {
       "job": "Paladin",
@@ -151,7 +151,7 @@
       "level": 100
     }
   ],
-  "fetched": "2026-12-31T15:27:10.479Z",
+  "fetched": "2026-12-31T21:56:25.844Z",
   "gear": [
     {
       "name": "Augmented Cryptlurker's Manatrigger",
@@ -189,6 +189,11 @@
       "itemLevel": 560
     },
     {
+      "name": "Palaka Choker of Fending",
+      "category": "Necklace",
+      "itemLevel": 536
+    },
+    {
       "name": "Augmented Cryptlurker's Bracelet of Fending",
       "category": "Bracelets",
       "itemLevel": 530
@@ -209,7 +214,7 @@
       "itemLevel": 30
     }
   ],
-  "itemLevel": 444,
+  "itemLevel": 533,
   "attributes": {
     "Strength": 1902,
     "Dexterity": 361,
@@ -254,5 +259,5 @@
     }
   ],
   "gcRank": "Storm Captain",
-  "parseMs": 6
+  "parseMs": 5.4
 }
